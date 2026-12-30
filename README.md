@@ -73,4 +73,4 @@ Merhaba, ben [Kaan](https://github.com/Tumerkaan). Endüstri Mühendisliği 4. s
 
 ## In English
 
-Seçmeli is an unofficial elective course guide for Industrial Engineering students at Istanbul Bilgi University. It puts 428 elective courses in one place so students can filter them by topic, schedule and grading, compare them side by side, and build a weekly plan with conflict warnings. It is a static site with no accounts and no tracking. The course data comes from the university's public catalogue. This is a trial version, currently in Turkish.
+Seçmeli is an unofficial elective course guide for Industrial Engineering students at Istanbul Bilgi University. It puts 428 elective courses in one place so students can filter them by topic, schedule and grading, compare them side by side, and build a weekly plan with conflict warnings. It is a static site with no accounts and no tracking. The course data comes from the university's public catalogue. This is a trial version that opens in Turkish; the EN button on the right switches it to English.
